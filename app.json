@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "ae6f89fc-2b05-4359-81db-d6ab7b171659"
+      }
+    },
+    "owner": "npodmoguilny",
+    "slug": "bidonesagua",
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "android": {
+      "package": "com.npodmoguilny.bidonesagua"
+    }
+  }
+}
